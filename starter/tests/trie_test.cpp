@@ -1,4 +1,4 @@
-#include "../starter/trie.h"
+#include "../trie.h"
 
 #include <cassert>
 #include <iostream>

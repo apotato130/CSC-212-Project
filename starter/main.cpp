@@ -1,19 +1,19 @@
-#include "song.h"
+#include "catalog.h"
 #include "trie.h"
 
 #include <iostream>
 #include <string>
 #include <unordered_map>
 
-int main() {
-    const Song catalog[]{
-        {100810572, "CSC Song", "Joel"},
-        {100810573, "CSC Song", "Joel"},
-        {100810574, "CSC Song Reprise", "Joel"},
-        {100810575, "Midnight Drive", "Luna Park"},
-        {100810576, "Midnight Rain", "Echo Lane"},
-        {100810577, "First Light", "Luna Park"},
-    };
+int main(int argc, char* argv[]) {
+    const std::string catalogPath = argc > 1 ? argv[1] : "data/songs.txt";
+    std::vector<Song> catalog;
+    try {
+        catalog = loadCatalog(catalogPath);
+    } catch (const std::runtime_error& error) {
+        std::cerr << error.what() << '\n';
+        return 1;
+    }
 
     Trie titles;
     Trie artists;
