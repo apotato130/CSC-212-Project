@@ -1,0 +1,42 @@
+name: C++ build and tests
+
+on: [push, pull_request]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Melodex
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror -pedantic \
+            starter/main.cpp starter/trie.cpp -o melodex
+
+      - name: Run trie tests
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror -pedantic \
+            starter/tests/trie_test.cpp starter/trie.cpp -o trie_test
+          ./trie_test
+
+      - name: Check catalog search
+        run: |
+          printf 'csc\na:jo\nunknown\n\n' | ./melodex > demo-output.txt
+          grep -Fq 'CSC Song by Joel [ID 100810572]' demo-output.txt
+          grep -Fq 'CSC Song by Joel [ID 100810573]' demo-output.txt
+          grep -Fq 'No matches.' demo-output.txt
+
+          printf '1|Test Track|Test Artist\n' > custom-catalog.txt
+          printf 'test tr\na:test ar\n\n' \
+            | ./melodex custom-catalog.txt > custom-output.txt
+          test "$(grep -Fc 'Test Track by Test Artist [ID 1]' custom-output.txt)" -eq 2
+
+      - name: Check duplicate ID rejection
+        run: |
+          printf '1|First Song|Artist\n1|Second Song|Artist\n' > duplicate-catalog.txt
+          if ./melodex duplicate-catalog.txt </dev/null 2> catalog-error.txt; then
+            echo 'Expected the app to reject duplicate song IDs.'
+            exit 1
+          fi
+          grep -Fq 'duplicate song ID' catalog-error.txt
