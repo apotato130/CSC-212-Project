@@ -1,6 +1,6 @@
 #include "catalog.h"
 #include "trie.h"
-
+#include "fuzzy.h"
 #include <iostream>
 #include <string>
 #include <unordered_map>
@@ -33,12 +33,17 @@ int main(int argc, char* argv[]) {
     while (std::cout << "> " && std::getline(std::cin, query) && !query.empty()) {
         const bool searchArtist = query.compare(0, 2, "a:") == 0;
         const Trie& index = searchArtist ? artists : titles;
-        const std::string_view prefix(query);
-        const auto results = index.autocomplete(searchArtist ? prefix.substr(2) : prefix,
-                                                resultLimit);
+                std::string_view prefix(query);
+        if (searchArtist) {
+            prefix.remove_prefix(2);
+        }
 
+        auto results = index.autocomplete(prefix, resultLimit);
         if (results.empty()) {
-            std::cout << "No matches.\n";
+            results = fuzzy::search(catalog, prefix, searchArtist, resultLimit);
+            if (!results.empty()) {
+                std::cout << "Possible matches:\n";
+            }
         }
         for (int id : results) {
             const Song& song = *songs.at(id);
