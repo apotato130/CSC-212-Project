@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melodex</title>
+<style>
+  :root { color-scheme: dark; font: 100%/1.5 system-ui; background: #111322; color: #f4f1ff; }
+  main { max-width: 42rem; margin: 4rem auto; padding: 0 1rem; }
+  h1 { font-size: clamp(2.5rem, 8vw, 4rem); margin-bottom: 1rem; }
+  form { display: flex; flex-wrap: wrap; gap: .75rem; }
+  label { display: grid; gap: .3rem; }
+  label:first-child { flex: 1 1 16rem; }
+  input, select, li { background: #22243a; color: inherit; padding: .7rem; border-radius: .5rem; }
+  input, select { font: inherit; min-width: 0; border: 1px solid #867ea5; }
+  :focus-visible { outline: 3px solid #cabaff; outline-offset: 2px; }
+  ul { padding: 0; list-style: none; }
+  li { margin: .5rem 0; }
+  #status { min-height: 1.5em; color: #cabaff; }
+</style>
+<main>
+  <h1>Melodex</h1>
+  <form>
+    <label>Search <input id="query" type="search" placeholder="Try Midnight" autocomplete="off" maxlength="200"></label>
+    <label>Search by
+      <select id="field"><option value="title">Title</option><option value="artist">Artist</option></select>
+    </label>
+  </form>
+  <p id="status" role="status"></p>
+  <ul id="results" aria-label="Search results"></ul>
+</main>
+<script>
+  const query = document.querySelector("#query");
+  const field = document.querySelector("#field");
+  const status = document.querySelector("#status");
+  const results = document.querySelector("#results");
+  let timer;
+  let request;
+
+  function queueSearch() {
+    clearTimeout(timer);
+    request?.abort();
+    results.replaceChildren();
+    const q = query.value.trim();
+    status.textContent = q ? "Searching…" : "";
+    if (!q) return;
+
+    const controller = new AbortController();
+    request = controller;
+    const params = new URLSearchParams({ q, field: field.value });
+    timer = setTimeout(async () => {
+      try {
+        const response = await fetch("/api/search?" + params, { signal: controller.signal });
+        const body = await response.json();
+        if (!response.ok) throw new Error(body.error || "Search failed.");
+        if (controller.signal.aborted) return;
+
+        for (const song of body.results) {
+          const row = document.createElement("li");
+          row.textContent = song.title + " by " + song.artist + " · ID " + song.id;
+          results.append(row);
+        }
+        if (!body.results.length) status.textContent = "No matches.";
+        else status.textContent = body.match === "fuzzy" ? "Possible matches" : "";
+      } catch (error) {
+        if (!controller.signal.aborted) status.textContent = error.message;
+      }
+    }, 160);
+  }
+
+  query.addEventListener("input", queueSearch);
+  field.addEventListener("change", queueSearch);
+  document.querySelector("form").addEventListener("submit", event => {
+    event.preventDefault();
+    queueSearch();
+  });
+</script>
+</html>
