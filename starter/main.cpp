@@ -38,6 +38,8 @@ int main(int argc, char* argv[]) {
             prefix.remove_prefix(2);
         }
 
+        
+        
         auto results = index.autocomplete(prefix, resultLimit);
         if (results.empty()) {
             results = fuzzy::search(catalog, prefix, searchArtist, resultLimit);
@@ -45,6 +47,11 @@ int main(int argc, char* argv[]) {
                 std::cout << "Possible matches:\n";
             }
         }
+
+        if (results.empty()) {
+            std::cout << "No matches.\n";
+        }
+
         for (int id : results) {
             const Song& song = *songs.at(id);
             std::cout << song.title << " by " << song.artist << " [ID " << song.id << "]\n";
