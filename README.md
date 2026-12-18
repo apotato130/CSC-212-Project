@@ -26,7 +26,9 @@ g++ -std=c++17 -pthread -Ibuild/include starter/server.cpp starter/trie.cpp -o b
 ./build/melodex_server
 ```
 
-Try **Title → `csc`** to see duplicate titles with distinct IDs. Try **Artist → `Jole`** to see typo-tolerant matches for Joel.
+Type `csc` to see duplicate titles with distinct IDs, or `Jole` to see typo-tolerant matches for Joel. Try `the beat` and choose **View all results** to expand artist matches. Select a track to open its details, or choose **Home** to clear the search and close the track panel. Recent songs and theme preference are saved in the browser.
+
+112 tracks include an optional Apple Music preview in the song details. Press Play to hear the provider-hosted clip. Previews require internet access, and coverage is limited to selected tracks.
 
 ## Run the command-line demo
 
@@ -40,9 +42,13 @@ Enter a title prefix or use `a:` for an artist query, such as `a:Jole`. Submit a
 
 ## How search works
 
-The program loads [the sample catalog](data/songs.txt) at startup. Each row contains `id|title|artist`. The C++ backend builds separate prefix tries for titles and artists. Each trie node uses an ordered map of character links, and complete keys store the matching song IDs. Search follows the prefix and collects up to ten results. The server looks up the song records by ID and returns JSON to the browser.
+The program loads [the sample catalog](data/songs.txt) at startup. Each row contains `id|title|artist`. The C++ backend builds separate prefix tries for titles and artists. Each trie node uses an ordered map of character links, and complete keys store the matching song IDs. The browser searches both tries and merges matching song IDs. The dropdown shows up to three suggestions, with an option to reveal every match. The server looks up song records by ID and returns JSON to the browser.
 
 If prefix search finds no results, Melodex checks complete titles or artist names using optimal string alignment distance. This counts insertions, deletions, substitutions, and adjacent swaps.
+
+The 731-track catalog includes the December 19, 2026 Billboard Hot 100 and 500 additional tracks from Billboard’s Greatest of All Time Hot 100 and selected year-end charts from 1970 through 2010, plus a small selection of classics. Artwork comes from the Apple iTunes Search API and the corresponding Billboard chart entries. The selected-song panel requests larger Billboard artwork when available. External cover images require an internet connection. Local covers and the music-note icon provide fallbacks. Songs without a verified cover display a music note.
+
+[Current chart snapshot](https://www.billboard.com/charts/hot-100/2026-12-19/) · [Greatest of All Time Hot 100](https://www.billboard.com/charts/greatest-hot-100-singles/) · [Billboard year-end charts](https://www.billboard.com/charts/year-end/) · [Chart data snapshot](https://github.com/mhollingshead/billboard-hot-100)
 
 ## Tests and benchmarks
 

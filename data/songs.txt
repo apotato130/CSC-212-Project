@@ -4,3 +4,728 @@
 100810575|Midnight Drive|Luna Park
 100810576|Midnight Rain|Echo Lane
 100810577|First Light|Luna Park
+100810578|Midnight City|M83
+100810579|Midnight Rain|Taylor Swift
+100810580|Midnight Sky|Miley Cyrus
+100810581|Midnight Train to Georgia|Gladys Knight & the Pips
+100810582|Love on Top|Beyoncé
+100810583|Love Story|Taylor Swift
+100810584|Love Me Do|The Beatles
+100810585|Lovely Day|Bill Withers
+100810586|Here Comes the Sun|The Beatles
+100810587|Blinding Lights|The Weeknd
+100810588|Dreams|Fleetwood Mac
+100810589|Purple Rain|Prince
+100810590|Smokin Out the Window|Bruno Mars, Anderson .Paak & Silk Sonic
+100810591|All Too Well|Taylor Swift
+100810592|Anti-Hero|Taylor Swift
+100810593|Blank Space|Taylor Swift
+100810594|Cardigan|Taylor Swift
+100810595|Cruel Summer|Taylor Swift
+100810596|Enchanted|Taylor Swift
+100810597|Fearless|Taylor Swift
+100810598|Lavender Haze|Taylor Swift
+100810599|Style|Taylor Swift
+100810600|Wildest Dreams|Taylor Swift
+100810601|You Belong with Me|Taylor Swift
+100810602|Across the Universe|The Beatles
+100810603|All You Need Is Love|The Beatles
+100810604|Come Together|The Beatles
+100810605|Don't Let Me Down|The Beatles
+100810606|Eleanor Rigby|The Beatles
+100810607|Hey Jude|The Beatles
+100810608|In My Life|The Beatles
+100810609|Let It Be|The Beatles
+100810610|Something|The Beatles
+100810611|Strawberry Fields Forever|The Beatles
+100810612|Yesterday|The Beatles
+100810613|After Hours|The Weeknd
+100810614|Can't Feel My Face|The Weeknd
+100810615|Die for You|The Weeknd
+100810616|Heartless|The Weeknd
+100810617|In Your Eyes|The Weeknd
+100810618|Save Your Tears|The Weeknd
+100810619|Starboy|The Weeknd
+100810620|Take My Breath|The Weeknd
+100810621|Alien Superstar|Beyoncé
+100810622|Break My Soul|Beyoncé
+100810623|Cuff It|Beyoncé
+100810624|Halo|Beyoncé
+100810625|Irreplaceable|Beyoncé
+100810626|Listen|Beyoncé
+100810627|Partition|Beyoncé
+100810628|Single Ladies (Put a Ring on It)|Beyoncé
+100810629|XO|Beyoncé
+100810630|1999|Prince
+100810631|I Would Die 4 U|Prince
+100810632|Kiss|Prince
+100810633|Let's Go Crazy|Prince
+100810634|Little Red Corvette|Prince
+100810635|Raspberry Beret|Prince
+100810636|When Doves Cry|Prince
+100810637|Don't Stop|Fleetwood Mac
+100810638|Everywhere|Fleetwood Mac
+100810639|Go Your Own Way|Fleetwood Mac
+100810640|Gypsy|Fleetwood Mac
+100810641|Landslide|Fleetwood Mac
+100810642|Rhiannon|Fleetwood Mac
+100810643|Sara|Fleetwood Mac
+100810644|The Chain|Fleetwood Mac
+100810645|Leave the Door Open|Silk Sonic
+100810646|Skate|Silk Sonic
+100810647|Put On a Smile|Silk Sonic
+100810648|After Last Night|Silk Sonic
+100810649|Fly as Me|Silk Sonic
+100810650|Flowers|Miley Cyrus
+100810651|Wrecking Ball|Miley Cyrus
+100810652|Party in the U.S.A.|Miley Cyrus
+100810653|The Climb|Miley Cyrus
+100810654|Malibu|Miley Cyrus
+100810655|Used to Be Young|Miley Cyrus
+100810656|Wait|M83
+100810657|Outro|M83
+100810658|Reunion|M83
+100810659|Steve McQueen|M83
+100810660|My Tears Are Becoming a Sea|M83
+100810661|Ain't No Sunshine|Bill Withers
+100810662|Lean on Me|Bill Withers
+100810663|Use Me|Bill Withers
+100810664|Grandma's Hands|Bill Withers
+100810665|All I Ask|Adele
+100810666|Chasing Pavements|Adele
+100810667|Easy on Me|Adele
+100810668|Hello|Adele
+100810669|Rolling in the Deep|Adele
+100810670|Set Fire to the Rain|Adele
+100810671|Someone Like You|Adele
+100810672|Around the World|Daft Punk
+100810673|Digital Love|Daft Punk
+100810674|Get Lucky|Daft Punk
+100810675|Harder, Better, Faster, Stronger|Daft Punk
+100810676|One More Time|Daft Punk
+100810677|Something About Us|Daft Punk
+100810678|Good Days|SZA
+100810679|Kill Bill|SZA
+100810680|Snooze|SZA
+100810681|Saturn|SZA
+100810682|The Weekend|SZA
+100810683|Broken Clocks|SZA
+100810684|Bad Habit|Steve Lacy
+100810685|Dark Red|Steve Lacy
+100810686|Mercury|Steve Lacy
+100810687|N Side|Steve Lacy
+100810688|Helmet|Steve Lacy
+100810689|Sir Duke|Stevie Wonder
+100810690|Superstition|Stevie Wonder
+100810691|Isn't She Lovely|Stevie Wonder
+100810692|Higher Ground|Stevie Wonder
+100810693|I Wish|Stevie Wonder
+100810694|You Are the Sunshine of My Life|Stevie Wonder
+100810695|All I Want For Christmas Is You|Mariah Carey
+100810696|Last Christmas|Wham!
+100810697|Jingle Bell Rock|Bobby Helms
+100810698|Rockin' Around The Christmas Tree|Brenda Lee
+100810699|It's The Most Wonderful Time Of The Year|Andy Williams
+100810700|Santa Tell Me|Ariana Grande
+100810701|Underneath The Tree|Kelly Clarkson
+100810702|Sleigh Ride|The Ronettes
+100810703|The Christmas Song (Merry Christmas To You)|Nat "King" Cole
+100810704|Feliz Navidad|Jose Feliciano
+100810705|Let It Snow! Let It Snow! Let It Snow!|Dean Martin
+100810706|A Holly Jolly Christmas|Burl Ives
+100810707|Christmas (Baby Please Come Home)|Darlene Love
+100810708|It's Beginning To Look A Lot Like Christmas|Michael Buble
+100810709|Vogue|Don Toliver Featuring Tame Impala & FKA Twigs
+100810710|Jingle Bells|Frank Sinatra With The Orchestra & Chorus Of Gordon Jenkins
+100810711|Deck The Halls|Nat King Cole
+100810712|White Christmas (1947)|Bing Crosby With Ken Darby Singers & John Scott Trotter & His Orchestra
+100810713|Run Rudolph Run|Chuck Berry
+100810714|It's Beginning To Look A Lot Like Christmas|Perry Como And The Fontane Sisters With Mitchell Ayres And His Orchestra
+100810715|Boston|Stella Lefty
+100810716|Here Comes Santa Claus (Right Down Santa Claus Lane)|Gene Autry
+100810717|Santa Baby|Eartha Kitt With Henri Rene And His Orchestra
+100810718|Rudolph The Red-Nosed Reindeer|Gene Autry & The Pinafores
+100810719|Blue Christmas|Elvis Presley
+100810720|Housewife|Tate McRae
+100810721|Wonderful Christmastime|Paul McCartney
+100810722|Santa, Can't You Hear Me|Kelly Clarkson & Ariana Grande
+100810723|Stupid Song|Olivia Rodrigo
+100810724|Christmastime Is Here|Vince Guaraldi Trio
+100810725|Nicole Kidman|ADELA
+100810726|Happy Xmas (War Is Over)|John & Yoko/The Plastic Ono Band With The Harlem Community Choir
+100810727|Mistletoe|Justin Bieber
+100810728|Stop The Wedding!|Ashe
+100810729|BbY WOW|Karol G With Judeline & rusowsky
+100810730|Please Come Home For Christmas|Eagles
+100810731|Flower In A Hurricane|Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard
+100810732|Holly Jolly Christmas|Michael Buble
+100810733|Last Thing You Need|Morgan Wallen
+100810734|MSG|Don Toliver Featuring SZA
+100810735|Patient Zero|Taylor Swift
+100810736|Snowman|Sia
+100810737|Little Saint Nick|The Beach Boys
+100810738|You're A Mean One, Mr. Grinch|Thurl Ravenscroft
+100810739|Centerstage|Don Toliver Featuring Roy Blair
+100810740|Happy Holiday / The Holiday Season|Andy Williams
+100810741|Merry Christmas|Ed Sheeran & Elton John
+100810742|Jaded|Koe Wetzel & Ella Langley
+100810743|Winter Wonderland|Darlene Love
+100810744|This Christmas|Donny Hathaway
+100810745|$100,000,000|Don Toliver
+100810746|Babydoll|Jamie Miller
+100810747|Be Her|Ella Langley
+100810748|Earrings|Malcolm Todd
+100810749|Ain't In LA|ADELA
+100810750|Expectations|Olivia Rodrigo Featuring Chappell Roan
+100810751|Party With The Boys|Don Toliver
+100810752|2 Much $|Don Toliver Featuring The-Dream
+100810753|Donchella|Don Toliver
+100810754|New Life|Don Toliver Featuring Ye
+100810755|Been By Now|Morgan Wallen
+100810756|Orbiter|Noah Kahan
+100810757|Creme Brulee|Don Toliver Featuring YoungBoy Never Broke Again
+100810758|Are You In Love?|Don Toliver
+100810759|My Body Isn't Ready|sombr
+100810760|Take Me Home (4 Christmas)|Olivia Rodrigo
+100810761|Lies|Zach Bryan Featuring Lana Del Rey
+100810762|Rethink Some Things|Luke Combs
+100810763|Petal|Ariana Grande
+100810764|Surreal|Don Toliver Featuring SAILORR
+100810765|War Hero|Don Toliver
+100810766|Animal|KATSEYE
+100810767|Company, Pt. 4|Don Toliver Featuring Usher
+100810768|Headache|Don Toliver
+100810769|Leave This Moment|Don Toliver Featuring Malcolm Todd
+100810770|Take Me Back (Leave Me There)|Cody Johnson
+100810771|Empty Words|Corey Kent
+100810772|Let's Get Back|Don Toliver
+100810773|Great Expectation|Sienna Spiro
+100810774|So Good|Jhene Aiko Featuring Kendrick Lamar
+100810775|Loser|Tame Impala
+100810776|Nothing|Steve Lacy
+100810777|Coming Up Roses|Harry Styles
+100810778|Painted You Pretty|Hudson Westbrook
+100810779|Burn This Shit Down|Travis Scott
+100810780|WTF GOIN|Belly Gang Kushington & 21 Savage
+100810781|Draw You Out|Noah Kahan
+100810782|Self Aware|Temper City
+100810783|Something To Lose|Stella Lefty With Vincent Mason
+100810784|Phone, Keys, Wallet|Lainey Wilson & John Mayer
+100810785|Cold Shoulder|Drake, Don Toliver & Yebba
+100810786|Bloodstream|Alyssa Grace
+100810787|I Want You|ENHYPEN
+100810788|Step Into Christmas|Elton John & CMAT
+100810789|Brand New Chanel$|Slayyyter
+100810790|Solar Eclipse|Drake & Don Toliver
+100810791|Say So|Dan + Shay
+100810792|Get To Drinkin'|Zach John King
+100810793|Oh Yeah?|Steve Lacy
+100810794|My Moon My Man|FINNEAS
+100810795|The Twist|Chubby Checker
+100810796|Smooth|Santana Featuring Rob Thomas
+100810797|Mack The Knife|Bobby Darin
+100810798|Uptown Funk!|Mark Ronson Featuring Bruno Mars
+100810799|How Do I Live|LeAnn Rimes
+100810800|Party Rock Anthem|LMFAO Featuring Lauren Bennett & GoonRock
+100810801|I Gotta Feeling|The Black Eyed Peas
+100810802|Macarena (Bayside Boys Mix)|Los del Rio
+100810803|Shape Of You|Ed Sheeran
+100810804|Physical|Olivia Newton-John
+100810805|You Light Up My Life|Debby Boone
+100810806|Closer|The Chainsmokers Featuring Halsey
+100810807|We Belong Together|Mariah Carey
+100810808|Un-Break My Heart|Toni Braxton
+100810809|Yeah!|Usher Featuring Lil Jon & Ludacris
+100810810|Bette Davis Eyes|Kim Carnes
+100810811|Circles|Post Malone
+100810812|Endless Love|Diana Ross & Lionel Richie
+100810813|Tonight's The Night (Gonna Be Alright)|Rod Stewart
+100810814|Foolish Games/You Were Meant For Me|Jewel
+100810815|(Everything I Do) I Do It For You|Bryan Adams
+100810816|I'Ll Make Love To You|Boyz II Men
+100810817|The Theme From "A Summer Place"|Percy Faith And His Orchestra
+100810818|Le Freak|Chic
+100810819|How Deep Is Your Love|Bee Gees
+100810820|Eye Of The Tiger|Survivor
+100810821|We Found Love|Rihanna Featuring Calvin Harris
+100810822|Girls Like You|Maroon 5 Featuring Cardi B
+100810823|Low|Flo Rida Featuring T-Pain
+100810824|Levitating|Dua Lipa
+100810825|I Just Want To Be Your Everything|Andy Gibb
+100810826|Too Close|Next
+100810827|Every Breath You Take|The Police
+100810828|Somebody That I Used To Know|Gotye Featuring Kimbra
+100810829|Despacito|Luis Fonsi & Daddy Yankee Featuring Justin Bieber
+100810830|Flashdance...What A Feeling|Irene Cara
+100810831|Tossin' And Turnin'|Bobby Lewis
+100810832|Old Town Road|Lil Nas X Featuring Billy Ray Cyrus
+100810833|The Battle Of New Orleans|Johnny Horton
+100810834|One Sweet Day|Mariah Carey & Boyz II Men
+100810835|Truly Madly Deeply|Savage Garden
+100810836|Silly Love Songs|Wings
+100810837|Let's Get It On|Marvin Gaye
+100810838|Night Fever|Bee Gees
+100810839|Another One Bites The Dust|Queen
+100810840|Mood|24kGoldn Featuring iann dior
+100810841|Say Say Say|Paul McCartney And Michael Jackson
+100810842|How You Remind Me|Nickelback
+100810843|Tie A Yellow Ribbon Round The Ole Oak Tree|Dawn Featuring Tony Orlando
+100810844|It's All In The Game|Tommy Edwards
+100810845|I Want To Hold Your Hand|The Beatles
+100810846|Shadow Dancing|Andy Gibb
+100810847|Call Me Maybe|Carly Rae Jepsen
+100810848|Blurred Lines|Robin Thicke Featuring T.I. + Pharrell
+100810849|Candle In The Wind 1997/Something About The Way You Look Tonight|Elton John
+100810850|No One|Alicia Keys
+100810851|I Will Always Love You|Whitney Houston
+100810852|End Of The Road|Boyz II Men
+100810853|Perfect|Ed Sheeran
+100810854|Boom Boom Pow|The Black Eyed Peas
+100810855|Call Me|Blondie
+100810856|Let Me Love You|Mario
+100810857|Stayin' Alive|Bee Gees
+100810858|Lady|Kenny Rogers
+100810859|Tik Tok|Ke$ha
+100810860|I'm A Believer|The Monkees
+100810861|Gold Digger|Kanye West Featuring Jamie Foxx
+100810862|Apologize|Timbaland Featuring OneRepublic
+100810863|The Sign|Ace of Base
+100810864|Centerfold|The J. Geils Band
+100810865|All About That Bass|Meghan Trainor
+100810866|Sunflower (Spider-Man: Into The Spider-Verse)|Post Malone & Swae Lee
+100810867|(Just Like) Starting Over|John Lennon
+100810868|Royals|Lorde
+100810869|The Boy Is Mine|Brandy & Monica
+100810870|Because I Love You (The Postman Song)|Stevie B
+100810871|I Love Rock 'N Roll|Joan Jett & The Blackhearts
+100810872|Aquarius / Let The Sunshine In / The Flesh Failures|The 5th Dimension
+100810873|Whoomp! (There It Is)|Tag Team
+100810874|God's Plan|Drake
+100810875|Moves Like Jagger|Maroon 5 Featuring Christina Aguilera
+100810876|Ebony And Ivory|Paul McCartney And Stevie Wonder
+100810877|Rush Rush|Paula Abdul
+100810878|That's What Friends Are For|Dionne & Friends Featuring Elton John, Gladys Knight And Stevie Wonder
+100810879|Happy|Pharrell Williams
+100810880|Upside Down|Diana Ross
+100810881|Sugar, Sugar|The Archies
+100810882|Just The Way You Are|Bruno Mars
+100810883|Dilemma|Nelly Featuring Kelly Rowland
+100810884|I Heard It Through The Grapevine|Marvin Gaye
+100810885|You're Still The One|Shania Twain
+100810886|Billie Jean|Michael Jackson
+100810887|Hot Stuff|Donna Summer
+100810888|Rockstar|Post Malone Featuring 21 Savage
+100810889|Gangsta's Paradise|Coolio Featuring L.V.
+100810890|Abracadabra|The Steve Miller Band
+100810891|You're So Vain|Carly Simon
+100810892|Bridge Over Troubled Water|Simon & Garfunkel
+100810893|(They Long To Be) Close To You|Carpenters
+100810894|American Woman/No Sugar Tonight|The Guess Who
+100810895|Raindrops Keep Fallin' On My Head|B.J. Thomas
+100810896|War|Edwin Starr
+100810897|Ain't No Mountain High Enough|Diana Ross
+100810898|I'll Be There|Jackson 5
+100810899|Get Ready|Rare Earth
+100810900|Band Of Gold|Freda Payne
+100810901|Mama Told Me (Not To Come)|Three Dog Night
+100810902|Everything Is Beautiful|Ray Stevens
+100810903|Make It With You|Bread
+100810904|Hitchin' A Ride|Vanity Fare
+100810905|ABC|Jackson 5
+100810906|The Love You Save/I Found That Girl|Jackson 5
+100810907|Cracklin' Rosie|Neil Diamond
+100810908|Candida|Dawn
+100810909|Spirit In The Sky|Norman Greenbaum
+100810910|Lay Down (Candles In The Rain)|Melanie With The Edwin Hawkins Singers
+100810911|Ball Of Confusion (That's What The World Is Today)|The Temptations
+100810912|All Right Now|Free
+100810913|I Want You Back|Jackson 5
+100810914|Julie, Do Ya Love Me|Bobby Sherman
+100810915|Green-Eyed Lady|Sugarloaf
+100810916|Ride Captain Ride|Blues Image
+100810917|Instant Karma (We All Shine On)|John Ono Lennon
+100810918|Patches|Clarence Carter
+100810919|Lookin' Out My Back Door/Long As I Can See The Light|Creedence Clearwater Revival
+100810920|Rainy Night In Georgia|Brook Benton
+100810921|Give Me Just A Little More Time|Chairmen of the Board
+100810922|Love Grows (Where My Rosemary Goes)|Edison Lighthouse
+100810923|SNOWBIRD|Anne Murray
+100810924|Hey There Lonely Girl|Eddie Holman
+100810925|Come And Get It|Badfinger
+100810926|Turn Back The Hands Of Time|Tyrone Davis
+100810927|In The Summertime|Mungo Jerry
+100810928|Indiana Wants Me|R. Dean Taylor
+100810929|(I Know) I'm Losing You|Rare Earth
+100810930|Easy Come, Easy Go|Bobby Sherman
+100810931|Still Water (Love)|Four Tops
+100810932|Make Me Smile|Chicago
+100810933|House Of The Rising Sun|Frijid Pink
+100810934|25 Or 6 To 4|Chicago
+100810935|My Baby Loves Lovin'|White Plains
+100810936|United We Stand|Brotherhood of Man
+100810937|We've Only Just Begun|Carpenters
+100810938|Arizona|Mark Lindsay
+100810939|Fire And Rain|James Taylor
+100810940|Groovy Situation|Gene Chandler
+100810941|Evil Ways|Santana
+100810942|No Time|The Guess Who
+100810943|The Wonder Of You/Mama Liked The Roses|Elvis Presley
+100810944|Up Around The Bend/Run Through The Jungle|Creedence Clearwater Revival
+100810945|I Just Can't Help Believing|B.J. Thomas
+100810946|Mississippi Queen|Mountain
+100810947|I Want To Take You Higher|Ike & Tina Turner & The Ikettes
+100810948|Yellow River|Christie
+100810949|Somebody's Been Sleeping|100 Proof Aged in Soul
+100810950|Lay A Little Lovin' On Me|Robin McNamara
+100810951|Up The Ladder To The Roof|The Supremes
+100810952|Travelin' Band/Who'll Stop The Rain|Creedence Clearwater Revival
+100810953|Psychedelic Shack|The Temptations
+100810954|Without Love (There Is Nothing)|Tom Jones
+100810955|Woodstock|Crosby, Stills, Nash & Young
+100810956|I'll Never Fall In Love Again|Dionne Warwick
+100810957|The Thrill Is Gone|B.B. King
+100810958|It's Only Make Believe|Glen Campbell
+100810959|Call Me|Aretha Franklin
+100810960|Magic|Olivia Newton-John
+100810961|Rock With You|Michael Jackson
+100810962|Do That To Me One More Time|Captain & Tennille
+100810963|Crazy Little Thing Called Love|Queen
+100810964|Funkytown|Lipps, Inc.
+100810965|The Rose|Bette Midler
+100810966|Escape|Rupert Holmes
+100810967|Cars|Gary Numan
+100810968|CRUISIN'|Smokey Robinson
+100810969|Lost In Love|Air Supply
+100810970|Little Jeannie|Elton John
+100810971|Ride Like The Wind|Christopher Cross
+100810972|Babe|Styx
+100810973|With You I'm Born Again|Billy Preston & Syreeta
+100810974|Shining Star|The Manhattans
+100810975|Still|Commodores
+100810976|Sexy Eyes|Dr. Hook
+100810977|Steal Away|Robbie Dupree
+100810978|Biggest Part Of Me|Ambrosia
+100810979|This Is It|Kenny Loggins
+100810980|Let's Get Serious|Jermaine Jackson
+100810981|Sailing|Christopher Cross
+100810982|Longer|Dan Fogelberg
+100810983|Coward Of The County|Kenny Rogers
+100810984|Ladies Night|Kool & The Gang
+100810985|TOO HOT|Kool & The Gang
+100810986|More Love|Kim Carnes
+100810987|Pop Muzik|M
+100810988|Brass In Pocket|Pretenders
+100810989|Special Lady|Ray, Goodman & Brown
+100810990|Send One Your Love|Stevie Wonder
+100810991|The Second Time Around|Shalamar
+100810992|We Don't Talk Anymore|Cliff Richard
+100810993|Stomp|The Brothers Johnson
+100810994|Heartache Tonight|Eagles
+100810995|Tired Of Toein' The Line|Rocky Burnette
+100810996|Better Love Next Time|Dr. Hook
+100810997|Him|Rupert Holmes
+100810998|On The Radio|Donna Summer
+100810999|Emotional Rescue|The Rolling Stones
+100811000|Rise|Herb Alpert
+100811001|All Out Of Love|Air Supply
+100811002|Cool Change|Little River Band
+100811003|You're Only Lonely|J.D. Souther
+100811004|Desire|Andy Gibb
+100811005|Let My Love Open The Door|Pete Townshend
+100811006|Romeo's Tune|Steve Forbert
+100811007|Daydream Believer|Anne Murray
+100811008|I Can't Tell You Why|Eagles
+100811009|Don't Let Go|Isaac Hayes
+100811010|She's Out Of My Life|Michael Jackson
+100811011|Fame|Irene Cara
+100811012|How Do I Make You|Linda Ronstadt
+100811013|Into The Night|Benny Mardones
+100811014|Let Me Love You Tonight|Pure Prairie League
+100811015|Misunderstanding|Genesis
+100811016|An American Dream|The Dirt Band
+100811017|One Fine Day|Carole King
+100811018|DIM ALL THE LIGHTS|Donna Summer
+100811019|You May Be Right|Billy Joel
+100811020|Should've Never Let You Go|Neil Sedaka & Dara Sedaka
+100811021|Pilot Of The Airwaves|Charlie Dore
+100811022|Hurt So Bad|Linda Ronstadt
+100811023|Off The Wall|Michael Jackson
+100811024|I Pledge My Love|Peaches & Herb
+100811025|The Long Run|Eagles
+100811026|Stand By Me|Mickey Gilley
+100811027|Heartbreaker|Pat Benatar
+100811028|Drivin' My Life Away|Eddie Rabbitt
+100811029|Take The Long Way Home|Supertramp
+100811030|Jo Jo|Boz Scaggs
+100811031|September Morn'|Neil Diamond
+100811032|Give Me The Night|George Benson
+100811033|Broken Hearted Me|Anne Murray
+100811034|You Decorated My Life|Kenny Rogers
+100811035|Tusk|Fleetwood Mac
+100811036|I Wanna Be Your Lover|Prince
+100811037|In America|The Charlie Daniels Band
+100811038|Breakdown Dead Ahead|Boz Scaggs
+100811039|Ships|Barry Manilow
+100811040|All Night Long|Joe Walsh
+100811041|Hold On|Wilson Phillips
+100811042|Nothing Compares 2 U|Sinead O'Connor
+100811043|Poison|Bell Biv DeVoe
+100811044|Vogue|Madonna
+100811045|Vision Of Love|Mariah Carey
+100811046|Another Day In Paradise|Phil Collins
+100811047|Hold On|En Vogue
+100811048|Do Me!|Bell Biv DeVoe
+100811049|How Am I Supposed To Live Without You|Michael Bolton
+100811050|Opposites Attract|Paula Abdul
+100811051|Escapade|Janet Jackson
+100811052|All I Wanna Do Is Make Love To You|Heart
+100811053|Close To You|Maxi Priest
+100811054|Black Velvet|Alannah Myles
+100811055|Release Me|Wilson Phillips
+100811056|Don't Know Much|Linda Ronstadt (Featuring Aaron Neville)
+100811057|All Around The World|Lisa Stansfield
+100811058|I Wanna Be Rich|Calloway
+100811059|Rub You The Right Way|Johnny Gill
+100811060|She Ain't Worth It|Glenn Medeiros Featuring Bobby Brown
+100811061|If Wishes Came True|Sweet Sensation
+100811062|(Can't Live Without Your) Love And Affection|Nelson
+100811063|Love Will Lead You Back|Taylor Dayne
+100811064|Don't Wanna Fall In Love|Jane Child
+100811065|Two To Make It Right|Seduction
+100811066|Sending All My Love|Linear
+100811067|Unskinny Bop|Poison
+100811068|Step By Step|New Kids on the Block
+100811069|Dangerous|Roxette
+100811070|We Didn't Start The Fire|Billy Joel
+100811071|I Don't Have The Heart|James Ingram
+100811072|Downtown Train|Rod Stewart
+100811073|Rhythm Nation|Janet Jackson
+100811074|I'll Be Your Everything|Tommy Page
+100811075|Everything|Jody Watley
+100811076|Back To Life|Soul II Soul
+100811077|Here And Now|Luther Vandross
+100811078|Alright|Janet Jackson
+100811079|Ice Ice Baby|Vanilla Ice
+100811080|Blame It On The Rain|Milli Vanilli
+100811081|Have You Seen Her|M.C. Hammer
+100811082|With Every Beat Of My Heart|Taylor Dayne
+100811083|Come Back To Me|Janet Jackson
+100811084|No More Lies|Michel'le
+100811085|Praying For Time|George Michael
+100811086|How Can We Be Lovers|Michael Bolton
+100811087|Do You Remember?|Phil Collins
+100811088|Ready Or Not|After 7
+100811089|U Can't Touch This|M.C. Hammer
+100811090|I Wish It Would Rain Down|Phil Collins
+100811091|Just Between You And Me|Lou Gramm
+100811092|Something Happened On The Way To Heaven|Phil Collins
+100811093|Black Cat|Janet Jackson
+100811094|Can't Stop|After 7
+100811095|Janie's Got A Gun|Aerosmith
+100811096|The Humpty Dance|Digital Underground
+100811097|I'll Be Your Shelter|Taylor Dayne
+100811098|Free Fallin'|Tom Petty
+100811099|Giving You The Benefit|Pebbles
+100811100|Enjoy The Silence|Depeche Mode
+100811101|Love Song|Tesla
+100811102|Price Of Love|Bad English
+100811103|Girls Nite Out|Tyler Collins
+100811104|What Kind Of Man Would I Be?|Chicago
+100811105|I Remember You|Skid Row
+100811106|Get Up! (Before The Night Is Over)|Technotronic
+100811107|Here We Are|Gloria Estefan
+100811108|Epic|Faith No More
+100811109|Love Takes Time|Mariah Carey
+100811110|Just Like Jesse James|Cher
+100811111|All Or Nothing|Milli Vanilli
+100811112|Romeo|Dino
+100811113|Everybody Everybody|Black Box
+100811114|I Go To Extremes|Billy Joel
+100811115|Whip Appeal|Babyface
+100811116|Oh Girl|Paul Young
+100811117|(It's Just) The Way That You Love Me|Paula Abdul
+100811118|We Can't Go Wrong|The Cover Girls
+100811119|When I'm Back On My Feet Again|Michael Bolton
+100811120|Make You Sweat|Keith Sweat
+100811121|This One's For The Children|New Kids on the Block
+100811122|What It Takes|Aerosmith
+100811123|Forever|Kiss
+100811124|Jerk Out|The Time
+100811125|Just A Friend|Biz Markie
+100811126|Without You|Motley Crue
+100811127|Swing The Mood|Jive Bunny & The Mastermixers
+100811128|Thieves In The Temple|Prince
+100811129|Mentirosa|Mellow Man Ace
+100811130|Tic-Tac-Toe|Kyper
+100811131|Bad Day|Daniel Powter
+100811132|Temperature|Sean Paul
+100811133|Promiscuous|Nelly Furtado Featuring Timbaland
+100811134|You're Beautiful|James Blunt
+100811135|Hips Don't Lie|Shakira Featuring Wyclef Jean
+100811136|Unwritten|Natasha Bedingfield
+100811137|Crazy|Gnarls Barkley
+100811138|Ridin'|Chamillionaire Featuring Krayzie Bone
+100811139|SexyBack|Justin Timberlake
+100811140|Check On It|Beyonce Featuring Slim Thug
+100811141|Be Without You|Mary J. Blige
+100811142|Grillz|Nelly Featuring Paul Wall, Ali & Gipp
+100811143|Over My Head (Cable Car)|The Fray
+100811144|Me & U|Cassie
+100811145|Buttons|The Pussycat Dolls Featuring Snoop Dogg
+100811146|Run It!|Chris Brown
+100811147|So Sick|Ne-Yo
+100811148|It's Goin' Down|Yung Joc
+100811149|SOS|Rihanna
+100811150|I Write Sins Not Tragedies|Panic! At The Disco
+100811151|Move Along|The All-American Rejects
+100811152|London Bridge|Fergie
+100811153|Dani California|Red Hot Chili Peppers
+100811154|Snap Yo Fingers|Lil Jon Featuring E-40 & Sean Paul Of The YoungBloodZ
+100811155|Lean Wit It, Rock Wit It|Dem Franchize Boyz Featuring Lil Peanut & Charlay
+100811156|What Hurts The Most|Rascal Flatts
+100811157|How To Save A Life|The Fray
+100811158|Unfaithful|Rihanna
+100811159|Chasing Cars|Snow Patrol
+100811160|Lips Of An Angel|Hinder
+100811161|Everytime We Touch|Cascada
+100811162|Ain't No Other Man|Christina Aguilera
+100811163|Dance, Dance|Fall Out Boy
+100811164|Money Maker|Ludacris Featuring Pharrell
+100811165|Ms. New Booty|Bubba Sparxxx Featuring Ying Yang Twins & Mr. ColliPark
+100811166|(When You Gonna) Give It Up To Me|Sean Paul Featuring Keyshia Cole
+100811167|Photograph|Nickelback
+100811168|Because Of You|Kelly Clarkson
+100811169|Stickwitu|The Pussycat Dolls
+100811170|I'm N Luv (Wit A Stripper)|T-Pain Featuring Mike Jones
+100811171|My Humps|The Black Eyed Peas
+100811172|Where'd You Go|Fort Minor Featuring Holly Brook
+100811173|Yo (Excuse Me Miss)|Chris Brown
+100811174|Walk Away|Kelly Clarkson
+100811175|Laffy Taffy|D4L
+100811176|What You Know|T.I.
+100811177|Dirty Little Secret|The All-American Rejects
+100811178|Savin' Me|Nickelback
+100811179|Don't Forget About Us|Mariah Carey
+100811180|Sexy Love|Ne-Yo
+100811181|U And Dat|E-40 Featuring T-Pain & Kandi Girl
+100811182|Far Away|Nickelback
+100811183|What's Left Of Me|Nick Lachey
+100811184|So What|Field Mob Featuring Ciara
+100811185|Do It To It|Cherish Featuring Sean Paul Of The YoungBloodZ
+100811186|Black Horse & The Cherry Tree|KT Tunstall
+100811187|There It Go! (The Whistle Song)|Juelz Santana
+100811188|Shoulder Lean|Young Dro Featuring T.I.
+100811189|Unpredictable|Jamie Foxx Featuring Ludacris
+100811190|My Love|Justin Timberlake Featuring T.I.
+100811191|Shake That|Eminem Featuring Nate Dogg
+100811192|Pullin' Me Back|Chingy Featuring Tyrese
+100811193|Bossy|Kelis Featuring Too $hort
+100811194|Chain Hang Low|Jibbs
+100811195|Smack That|Akon Featuring Eminem
+100811196|One Wish|Ray J
+100811197|Sugar, We're Goin' Down|Fall Out Boy
+100811198|Gimme That|Chris Brown Featuring Lil Wayne
+100811199|I Know You See It|Yung Joc Featuring Brandy 'Ms. B.' Hambrick
+100811200|Who Says You Can't Go Home|Bon Jovi
+100811201|Too Little Too Late|JoJo
+100811202|Touch It|Busta Rhymes
+100811203|Rompe|Daddy Yankee
+100811204|Deja Vu|Beyonce Featuring Jay Z
+100811205|Life Is A Highway|Rascal Flatts
+100811206|Call Me When You're Sober|Evanescence
+100811207|Jesus, Take The Wheel|Carrie Underwood
+100811208|Show Stopper|Danity Kane
+100811209|Get Up|Ciara Featuring Chamillionaire
+100811210|We Be Burnin'|Sean Paul
+100811211|Hate Me|Blue October
+100811212|You And Me|Lifehouse
+100811213|Beep|The Pussycat Dolls Featuring will.i.am
+100811214|I Think They Like Me|Dem Franchize Boyz Featuring Jermaine Dupri, Da Brat & Bow Wow
+100811215|Say Goodbye|Chris Brown
+100811216|Waiting On The World To Change|John Mayer
+100811217|Soul Survivor|Young Jeezy Featuring Akon
+100811218|Pump It|The Black Eyed Peas
+100811219|When I'm Gone|Eminem
+100811220|Hung Up|Madonna
+100811221|Stay Fly|Three 6 Mafia Featuring Young Buck & Eightball & MJG
+100811222|Love|Keyshia Cole
+100811223|When You're Mad|Ne-Yo
+100811224|Why You Wanna|T.I.
+100811225|Stupid Girls|P!nk
+100811226|Feel Good Inc|Gorillaz
+100811227|I'm Sprung|T-Pain
+100811228|Do I Make You Proud|Taylor Hicks
+100811229|For You I Will (Confidence)|Teddy Geiger
+100811230|Need You Now|Lady Antebellum
+100811231|Hey, Soul Sister|Train
+100811232|California Gurls|Katy Perry Featuring Snoop Dogg
+100811233|OMG|Usher Featuring will.i.am
+100811234|Airplanes|B.o.B Featuring Hayley Williams
+100811235|Love The Way You Lie|Eminem Featuring Rihanna
+100811236|Bad Romance|Lady Gaga
+100811237|Dynamite|Taio Cruz
+100811238|Break Your Heart|Taio Cruz Featuring Ludacris
+100811239|Nothin' On You|B.o.B Featuring Bruno Mars
+100811240|I Like It|Enrique Iglesias Featuring Pitbull
+100811241|BedRock|Young Money Featuring Lloyd
+100811242|In My Head|Jason Derulo
+100811243|Rude Boy|Rihanna
+100811244|Telephone|Lady Gaga Featuring Beyonce
+100811245|Teenage Dream|Katy Perry
+100811246|Cooler Than Me|Mike Posner
+100811247|Imma Be|The Black Eyed Peas
+100811248|Empire State Of Mind|Jay-Z + Alicia Keys
+100811249|DJ Got Us Fallin' In Love|Usher Featuring Pitbull
+100811250|Billionaire|Travie McCoy Featuring Bruno Mars
+100811251|Not Afraid|Eminem
+100811252|Replay|Iyaz
+100811253|Sexy Chick|David Guetta Featuring Akon
+100811254|Breakeven|The Script
+100811255|Your Love Is My Drug|Ke$ha
+100811256|Fireflies|Owl City
+100811257|Say Aah|Trey Songz Featuring Fabolous
+100811258|Find Your Love|Drake
+100811259|Alejandro|Lady Gaga
+100811260|Ridin' Solo|Jason Derulo
+100811261|Just A Dream|Nelly
+100811262|How Low|Ludacris
+100811263|Like A G6|Far*East Movement Featuring Cataracs & Dev
+100811264|Carry Out|Timbaland Featuring Justin Timberlake
+100811265|Haven't Met You Yet|Michael Buble
+100811266|Club Can't Handle Me|Flo Rida Featuring David Guetta
+100811267|Down|Jay Sean Featuring Lil Wayne
+100811268|Bulletproof|La Roux
+100811269|Whatcha Say|Jason Derulo
+100811270|Baby|Justin Bieber Featuring Ludacris
+100811271|Whataya Want From Me|Adam Lambert
+100811272|Mine|Taylor Swift
+100811273|Only Girl (In The World)|Rihanna
+100811274|Live Like We're Dying|Kris Allen
+100811275|Hard|Rihanna Featuring Jeezy
+100811276|Young Forever|Jay-Z + Mr. Hudson
+100811277|Blah Blah Blah|Ke$ha Featuring 3OH!3
+100811278|Bottoms Up|Trey Songz Featuring Nicki Minaj
+100811279|Do You Remember|Jay Sean Featuring Sean Paul & Lil Jon
+100811280|All The Right Moves|OneRepublic
+100811281|According To You|Orianthi
+100811282|My Chick Bad|Ludacris Featuring Nicki Minaj
+100811283|Meet Me Halfway|The Black Eyed Peas
+100811284|Take It Off|Ke$ha
+100811285|Over|Drake
+100811286|Animal|Neon Trees
+100811287|Misery|Maroon 5
+100811288|Magic|B.o.B Featuring Rivers Cuomo
+100811289|Paparazzi|Lady Gaga
+100811290|Tie Me Down|New Boyz Featuring Ray J
+100811291|Your Love|Nicki Minaj
+100811292|Deuces|Chris Brown Featuring Tyga & Kevin McCall
+100811293|3|Britney Spears
+100811294|Impossible|Shontelle
+100811295|Bohemian Rhapsody|Queen
+100811296|Smells Like Teen Spirit|Nirvana
+100811297|Sweet Child O' Mine|Guns N' Roses
+100811298|Never Gonna Give You Up|Rick Astley
+100811299|Hey Ya!|Outkast
+100811300|Wonderwall|Oasis
+100811301|Dancing Queen|ABBA
+100811302|Mr. Brightside|The Killers

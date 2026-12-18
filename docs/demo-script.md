@@ -1,36 +1,40 @@
 # Melodex class demo
 
-## Setup
+## Before the showcase
 
-Start the server from the repository root and open
-http://127.0.0.1:3000/ in the browser. Keep `benchmarks/timings.svg`
-open in a second tab. Rehearse with the checked-in `data/songs.txt`.
+Start the server from the repository root. Open http://127.0.0.1:3000/
+and the [benchmark graph](../benchmarks/timings.svg) in separate tabs.
+Keep the CLI available as a backup. If using audio, try the clip once
+on the event network and keep the volume low.
 
-## Presenter 1 · Search demo · About 90 seconds
+## Solo walkthrough
 
-1. “Melodex finds songs when you remember only part of a title or an
-   artist name. The browser sends the query to our C++ search engine.”
-2. Choose Title and type `csc`. Point to the two `CSC Song` entries
-   and their different IDs. Explain that the trie returns song IDs,
-   which the server uses to retrieve the full records.
-3. Choose Artist and type `Jole`. Point to Possible matches and the
-   three Joel records. “Swapping the last two letters costs one edit,
-   so the fallback can recover the intended artist.”
-4. Switch to Title and type `unknown` to show the empty result.
+1. **Open with the problem.** “Melodex helps you find music from a
+   partial title or artist name, even if you misspell it.”
+2. **Show live search.** Type `m`, then `midnight city`. Explain that the
+   browser sends the prefix to C++, which searches both tries and
+   combines results by song ID. Select the track to show its cover
+   and details.
+3. **Show a typo.** Type `Jole`. Point to Possible matches and the Joel
+   records. “When the trie finds no prefix matches, the fallback
+   checks edits. Swapping the last two letters costs one edit.”
+4. **Explain the baseline.** The trie follows a shared character path
+   and collects IDs below it. The sorted array uses binary search to
+   find the first possible match and reads consecutive matches. The
+   benchmark limits both methods to ten results and compares their
+   ordered IDs.
+5. **Show the graph.** The sorted array built faster at every size in
+   the published run. It also handled lookups faster through 50,000
+   songs. At 100,000 songs the trie was about 21 ns per query faster
+   in that run. Timings vary across runs and machines.
 
-## Presenter 2 · Data structures and results · About 90 seconds
+## If there is extra time
 
-1. “The trie follows one character at a time. Titles with the same
-   prefix share a path. Once we reach the prefix, we collect up to
-   ten IDs below it.”
-2. “The sorted array uses binary search to jump to the first candidate
-   and then reads consecutive matching entries up to the same limit.”
-3. Open `benchmarks/timings.svg`. Point out that the sorted array built
-   faster at every size. At 100,000 songs the trie was slightly faster
-   for lookup in this run, by about 21 ns per query.
-4. “We checked that both indexes returned the same ordered IDs for
-   the benchmark queries. The graph measures title autocomplete on
-   synthetic catalogs.”
+- Type `csc` and open the two `CSC Song` records to compare their IDs.
+- Type `the beat` and choose View all results to show artist matching.
+- Select `Midnight City` and play the optional Apple Music preview.
+  The browser streams the clip and the C++ trie handles song search.
+- Press Home to close the song panel and stop the preview.
 
 ## If the browser demo is interrupted
 
