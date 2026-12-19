@@ -56,7 +56,7 @@ The 731-track catalog includes the December 19, 2026 Billboard Hot 100 and 500 a
 
 The provisional baseline uses binary search over a sorted array, followed by a bounded scan of matching entries. In the published synthetic title benchmark, the sorted array built faster at every tested size. It also had lower lookup latency through 50,000 songs. At 100,000 songs, the trie was about 21 ns per query faster in that run.
 
-- [Final report](docs/final-report.md)
+- [Final report](REPORT.md)
 - [Demo script](docs/demo-script.md)
 - [Benchmark data](benchmarks/results.csv)
 - [Benchmark graph](benchmarks/timings.svg)
