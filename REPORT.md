@@ -6,11 +6,11 @@ University of Rhode Island | CSC 212 Data Structures | Fall 2026
 
 ### Team Members
 
-- Joel Gomes — joel.gomes@uri.edu (individual project)
+- Joel Gomes — joel.gomes@uri.edu (sole active contributor to the final project)
 
 ### TA or Instructor Consultation
 
-Professor Marco Alvarez. Consultation took place during Fall 2026; the exact date is not yet documented.
+Professor Marco Alvarez, approximately October 28, 2026 (exact date uncertain). I also briefly discussed my group situation with him during the December 18 project showcase.
 
 ### GitHub Repository
 
@@ -165,4 +165,4 @@ The repository includes correctness tests, benchmark code, the measured data, an
 
 ## 7. Team Contributions
 
-Joel Gomes was the sole student contributor. My responsibilities included the project design, C++ trie and search implementation, catalog integration, browser interface, testing and benchmarking, project documentation, and presentation at the showcase, with assistance from Codex as described above.
+I initially had a group, but communication with the other members stopped, so I completed the final project individually. I briefly discussed this situation with Professor Alvarez during the showcase. My responsibilities included the project design, C++ trie and search implementation, catalog integration, browser interface, testing and benchmarking, project documentation, and presentation at the showcase, with assistance from Codex as described above.
