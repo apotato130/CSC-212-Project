@@ -10,7 +10,7 @@ University of Rhode Island | CSC 212 Data Structures | Fall 2026
 
 ### TA or Instructor Consultation
 
-Professor Marco Alvarez, approximately October 28, 2026 (exact date uncertain). I also briefly discussed my group situation with him during the December 18 project showcase.
+Professor Marco Alvarez, approximately October 28, 2026 (exact date uncertain), during the project planning stage. His feedback was that the linear-search approach was too simple, which informed the direction of the project.
 
 ### GitHub Repository
 
@@ -159,7 +159,9 @@ The last command requires Matplotlib. The repository contains the reported [CSV 
 
 I used OpenAI Codex to generate much of the project code, including much of the C++ implementation, and to assist with debugging, documentation, and organizing the final report. I directed the development process, reviewed and tested the generated code, and revised the implementation instead of accepting every suggestion.
 
-For example, I rejected the initial appearance of the application because it was too bland, and requested a more visually engaging interface. During the planning stage, I also rejected the suggested project name MusicMind and selected Melodex instead. After Professor Alvarez explained that a linear-search approach was too simple, I moved away from that direction and continued with a trie-based search and sorted-vector comparison.
+For example, I rejected the initial appearance of the application because it was too bland. I actively directed and personalized the interface through my own prompts, reviewing the results and refining its visual design to better match my vision for Melodex. During the planning stage, I also rejected the suggested project name MusicMind and selected Melodex instead. After Professor Alvarez explained that a linear-search approach was too simple, I moved away from that direction and continued with a trie-based search and sorted-vector comparison.
+
+Another correction during development was restoring the command-line interface's `No matches.` message when both prefix and fuzzy searches return no results. This made the behavior clear to the user and is recorded in the [December 17 commit](https://github.com/apotato130/CSC-212-Project/commit/86cd960f74bebbe2a48af98eb5b427ea22e09550).
 
 I checked the code and benchmark results against the actual implementation rather than relying on an AI-generated explanation. One important correction in the project's documentation was to avoid presenting the trie as automatically faster than the sorted vector. The measured results showed the opposite at most tested sizes, and the report preserves those results and their limitations. The report also distinguishes the trie-based prefix search from the separate catalog-scanning fuzzy search, and explains the actual edit-distance thresholds rather than treating every misspelling as a one-edit match.
 
@@ -167,4 +169,4 @@ The repository includes correctness tests, benchmark code, the measured data, an
 
 ## 7. Team Contributions
 
-I initially had a group, but communication with the other members stopped, so I completed the final project individually. I briefly discussed this situation with Professor Alvarez during the showcase. I directed the project design and development, including the C++ trie and search implementation, catalog integration, and browser interface. Codex generated much of the code; I reviewed, tested, and revised it. I also handled benchmarking, project documentation, GitHub commits, and the showcase presentation.
+I initially had a group, but communication with the other members stopped, so I completed the final project individually. I briefly discussed this situation with Professor Alvarez during the showcase. I directed the project design and development, including the C++ trie and search implementation, catalog integration, and browser interface. Codex generated much of the code; I reviewed, tested, and revised it, and personally guided the interface design through iterative prompts. I also handled benchmarking, project documentation, GitHub commits, and the showcase presentation.
