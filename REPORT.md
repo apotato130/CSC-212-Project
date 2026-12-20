@@ -157,12 +157,14 @@ The last command requires Matplotlib. The repository contains the reported [CSV 
 
 ## 6. AI Usage
 
-OpenAI Codex was the AI tool used in this project. It assisted with code development, debugging, documentation, and organizing the final report. The code and benchmark results were checked against the actual implementation rather than relying on an AI-generated explanation.
+I used OpenAI Codex to generate much of the project code, including much of the C++ implementation, and to assist with debugging, documentation, and organizing the final report. I directed the development process, reviewed and tested the generated code, and revised the implementation instead of accepting every suggestion.
 
-I cannot identify a specific AI-generated mistake or rejected suggestion with confidence, so this report does not attribute an unverified bug or correction to Codex. One important correction in the project's documentation was to avoid presenting the trie as automatically faster than the sorted vector. The measured results showed the opposite at most tested sizes, and the report preserves those results and their limitations. The report also distinguishes the trie-based prefix search from the separate catalog-scanning fuzzy search, and explains the actual edit-distance thresholds rather than treating every misspelling as a one-edit match.
+For example, I rejected the initial appearance of the application because it was too bland, and requested a more visually engaging interface. During the planning stage, I also rejected the suggested project name MusicMind and selected Melodex instead. After Professor Alvarez explained that a linear-search approach was too simple, I moved away from that direction and continued with a trie-based search and sorted-vector comparison.
+
+I checked the code and benchmark results against the actual implementation rather than relying on an AI-generated explanation. One important correction in the project's documentation was to avoid presenting the trie as automatically faster than the sorted vector. The measured results showed the opposite at most tested sizes, and the report preserves those results and their limitations. The report also distinguishes the trie-based prefix search from the separate catalog-scanning fuzzy search, and explains the actual edit-distance thresholds rather than treating every misspelling as a one-edit match.
 
 The repository includes correctness tests, benchmark code, the measured data, and reproducible build instructions so the implementation and claims can be evaluated independently.
 
 ## 7. Team Contributions
 
-I initially had a group, but communication with the other members stopped, so I completed the final project individually. I briefly discussed this situation with Professor Alvarez during the showcase. My responsibilities included the project design, C++ trie and search implementation, catalog integration, browser interface, testing and benchmarking, project documentation, and presentation at the showcase, with assistance from Codex as described above.
+I initially had a group, but communication with the other members stopped, so I completed the final project individually. I briefly discussed this situation with Professor Alvarez during the showcase. I directed the project design and development, including the C++ trie and search implementation, catalog integration, and browser interface. Codex generated much of the code; I reviewed, tested, and revised it. I also handled benchmarking, project documentation, GitHub commits, and the showcase presentation.
